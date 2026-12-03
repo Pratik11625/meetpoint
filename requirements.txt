@@ -1,0 +1,15 @@
+# Version ranges: new fixes are allowed, a surprise major release is not.
+# requirements.lock.txt has the exact versions this app was tested with (pip install -r requirements.lock.txt).
+streamlit>=1.50,<2
+folium>=0.17,<1
+streamlit-folium>=0.22,<1
+streamlit-js-eval>=0.1.7,<2
+streamlit-geolocation>=0.0.10,<1
+qrcode[pil]>=7.4,<9
+networkx>=3.2,<4
+numpy>=1.26,<3
+pandas>=2.1,<4
+shapely>=2.0,<3
+requests>=2.31,<3
+# Only needed to rebuild the boundary files with scripts/build_boundaries.py:
+# geopandas
