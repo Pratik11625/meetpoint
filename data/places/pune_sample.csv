@@ -1,0 +1,95 @@
+id,name,category,lat,lon,area,source
+a-kothrud,Kothrud,area,18.5074,73.8077,Kothrud,sample-approx
+a-karve-nagar,Karve Nagar,area,18.4900,73.8200,Karve Nagar,sample-approx
+a-erandwane,Erandwane,area,18.5057,73.8312,Erandwane,sample-approx
+a-warje,Warje,area,18.4833,73.7990,Warje,sample-approx
+a-bavdhan,Bavdhan,area,18.5180,73.7770,Bavdhan,sample-approx
+a-pashan,Pashan,area,18.5380,73.7920,Pashan,sample-approx
+a-baner,Baner,area,18.5590,73.7868,Baner,sample-approx
+a-balewadi,Balewadi,area,18.5770,73.7780,Balewadi,sample-approx
+a-aundh,Aundh,area,18.5580,73.8075,Aundh,sample-approx
+a-sus,Sus,area,18.5440,73.7620,Sus,sample-approx
+a-hinjewadi,Hinjewadi Phase 1,area,18.5912,73.7389,Hinjewadi,sample-approx
+a-wakad,Wakad,area,18.5980,73.7600,Wakad,sample-approx
+a-pimple-saudagar,Pimple Saudagar,area,18.5970,73.7980,Pimple Saudagar,sample-approx
+a-pimpri,Pimpri,area,18.6279,73.8009,Pimpri,sample-approx
+a-chinchwad,Chinchwad,area,18.6430,73.7940,Chinchwad,sample-approx
+a-nigdi,Nigdi,area,18.6540,73.7690,Nigdi,sample-approx
+a-akurdi,Akurdi,area,18.6480,73.7640,Akurdi,sample-approx
+a-bhosari,Bhosari,area,18.6460,73.8470,Bhosari,sample-approx
+a-dapodi,Dapodi,area,18.5740,73.8330,Dapodi,sample-approx
+a-khadki,Khadki,area,18.5630,73.8450,Khadki,sample-approx
+a-shivajinagar,Shivajinagar,area,18.5308,73.8475,Shivajinagar,sample-approx
+a-deccan,Deccan Gymkhana,area,18.5167,73.8409,Deccan,sample-approx
+a-fc-road,FC Road,area,18.5240,73.8410,Deccan,sample-approx
+a-sadashiv-peth,Sadashiv Peth,area,18.5130,73.8530,Sadashiv Peth,sample-approx
+a-swargate,Swargate,area,18.5018,73.8636,Swargate,sample-approx
+a-camp,Camp,area,18.5136,73.8786,Camp,sample-approx
+a-pune-station,Pune Station,area,18.5286,73.8744,Pune Station,sample-approx
+a-koregaon-park,Koregaon Park,area,18.5362,73.8938,Koregaon Park,sample-approx
+a-kalyani-nagar,Kalyani Nagar,area,18.5470,73.9020,Kalyani Nagar,sample-approx
+a-yerwada,Yerwada,area,18.5530,73.8864,Yerwada,sample-approx
+a-viman-nagar,Viman Nagar,area,18.5679,73.9143,Viman Nagar,sample-approx
+a-kharadi,Kharadi,area,18.5511,73.9474,Kharadi,sample-approx
+a-wadgaon-sheri,Wadgaon Sheri,area,18.5580,73.9250,Wadgaon Sheri,sample-approx
+a-mundhwa,Mundhwa,area,18.5330,73.9290,Mundhwa,sample-approx
+a-hadapsar,Hadapsar,area,18.5089,73.9260,Hadapsar,sample-approx
+a-magarpatta,Magarpatta,area,18.5146,73.9300,Magarpatta,sample-approx
+a-wanowrie,Wanowrie,area,18.4930,73.8970,Wanowrie,sample-approx
+a-kondhwa,Kondhwa,area,18.4637,73.8947,Kondhwa,sample-approx
+a-undri,Undri,area,18.4620,73.9100,Undri,sample-approx
+a-katraj,Katraj,area,18.4575,73.8677,Katraj,sample-approx
+a-sinhagad-road,Sinhagad Road,area,18.4780,73.8200,Sinhagad Road,sample-approx
+c-german-bakery,German Bakery,cafe,18.5364,73.8932,Koregaon Park,sample-approx
+c-goodluck,Cafe Goodluck,cafe,18.5164,73.8411,Deccan,sample-approx
+c-kayani,Kayani Bakery,cafe,18.5126,73.8777,Camp,sample-approx
+c-vohuman,Vohuman Cafe,cafe,18.5149,73.8782,Camp,sample-approx
+c-aundh-cafe,Aundh Lake Cafe,cafe,18.5605,73.8085,Aundh,sample-approx
+c-baner-cafe,Baner Hilltop Cafe,cafe,18.5610,73.7890,Baner,sample-approx
+c-kothrud-cafe,Kothrud Corner Cafe,cafe,18.5078,73.8110,Kothrud,sample-approx
+c-viman-cafe,Viman Nagar Cafe,cafe,18.5670,73.9145,Viman Nagar,sample-approx
+c-hadapsar-cafe,Magarpatta Cafe,cafe,18.5150,73.9275,Magarpatta,sample-approx
+c-shivaji-cafe,Shivajinagar Cafe,cafe,18.5320,73.8490,Shivajinagar,sample-approx
+c-pimpri-cafe,Pimpri Central Cafe,cafe,18.6270,73.8030,Pimpri,sample-approx
+c-kalyani-cafe,Kalyani Nagar Cafe,cafe,18.5465,73.9015,Kalyani Nagar,sample-approx
+r-vaishali,Vaishali,restaurant,18.5225,73.8410,FC Road,sample-approx
+r-roopali,Roopali,restaurant,18.5235,73.8412,FC Road,sample-approx
+r-ks-garden,Koregaon Park Garden Restaurant,restaurant,18.5380,73.8925,Koregaon Park,sample-approx
+r-camp-dine,Camp Dine,restaurant,18.5170,73.8790,Camp,sample-approx
+r-aundh-dine,Aundh Family Restaurant,restaurant,18.5590,73.8095,Aundh,sample-approx
+r-baner-dine,Baner Road Dhaba,restaurant,18.5580,73.7880,Baner,sample-approx
+r-kharadi-dine,Kharadi Food Court,restaurant,18.5520,73.9480,Kharadi,sample-approx
+r-station-dine,Station Road Restaurant,restaurant,18.5290,73.8740,Pune Station,sample-approx
+r-hadapsar-dine,Hadapsar Family Restaurant,restaurant,18.5110,73.9250,Hadapsar,sample-approx
+r-swargate-dine,Swargate Thali House,restaurant,18.5025,73.8625,Swargate,sample-approx
+m-phoenix,Phoenix Marketcity,mall,18.5622,73.9170,Viman Nagar,sample-approx
+m-amanora,Amanora Mall,mall,18.5174,73.9346,Hadapsar,sample-approx
+m-seasons,Seasons Mall,mall,18.5120,73.9310,Magarpatta,sample-approx
+m-pavilion,Pavilion Mall,mall,18.5304,73.8287,Shivajinagar,sample-approx
+m-westend,West End Mall,mall,18.5590,73.8105,Aundh,sample-approx
+m-elpro,Elpro City Square,mall,18.6394,73.7972,Chinchwad,sample-approx
+m-xion,Xion Mall,mall,18.5903,73.7355,Hinjewadi,sample-approx
+m-kumar-pacific,Kumar Pacific Mall,mall,18.4870,73.8665,Swargate,sample-approx
+m-wakad,Wakad Mall,mall,18.5965,73.7609,Wakad,sample-approx
+p-empress,Empress Garden,park,18.5030,73.8880,Camp,sample-approx
+p-sambhaji,Sambhaji Park,park,18.5167,73.8433,Deccan,sample-approx
+p-bund,Bund Garden,park,18.5365,73.8840,Pune Station,sample-approx
+p-saras-baug,Saras Baug,park,18.5000,73.8520,Sadashiv Peth,sample-approx
+p-pashan-lake,Pashan Lake,park,18.5380,73.7850,Pashan,sample-approx
+p-sppu,SPPU Campus Lawns,park,18.5525,73.8255,Aundh,sample-approx
+p-aga-khan,Aga Khan Palace Gardens,park,18.5530,73.9020,Yerwada,sample-approx
+p-zoo,Rajiv Gandhi Zoo,park,18.4505,73.8650,Katraj,sample-approx
+h-vetal,Vetal Tekdi,hill,18.5195,73.8115,Kothrud,sample-approx
+h-parvati,Parvati Hill,hill,18.4967,73.8424,Sadashiv Peth,sample-approx
+h-taljai,Taljai Tekdi,hill,18.4840,73.8460,Sinhagad Road,sample-approx
+h-sinhagad,Sinhagad Fort,hill,18.3665,73.7559,Sinhagad,sample-approx
+s-tulshibaug,Tulshibaug Market,shop,18.5130,73.8560,Sadashiv Peth,sample-approx
+s-mandai,Mahatma Phule Mandai,shop,18.5110,73.8600,Swargate,sample-approx
+s-fashion-street,Fashion Street,shop,18.5160,73.8760,Camp,sample-approx
+s-chitale,Chitale Bandhu Mithaiwale,shop,18.5120,73.8520,Sadashiv Peth,sample-approx
+t-laxmi,Laxmi Road,street,18.5150,73.8560,Sadashiv Peth,sample-approx
+t-jm,JM Road,street,18.5190,73.8410,Deccan,sample-approx
+t-mg,MG Road Camp,street,18.5170,73.8770,Camp,sample-approx
+t-kp-north,North Main Road Koregaon Park,street,18.5380,73.8940,Koregaon Park,sample-approx
+t-baner-road,Baner Road,street,18.5570,73.7900,Baner,sample-approx
+t-fc,Fergusson College Road,street,18.5236,73.8410,Deccan,sample-approx
